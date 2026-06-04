@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile • X</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+  
+  <div class="main-container">
+    
+    <!-- Left Sidebar -->
+    <div class="left-sidebar">
+      <div class="logo">𝕏</div>
+      <nav>
+        <a href="home.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#"><i class="fa-solid fa-magnifying-glass"></i> Explore</a>
+        <a href="#"><i class="fa-solid fa-bell"></i> Notifications</a>
+        <a href="#"><i class="fa-solid fa-envelope"></i> Messages</a>
+        <a href="profile.html" class="active"><i class="fa-solid fa-user"></i> Profile</a>
+        <a href="#"><i class="fa-solid fa-ellipsis"></i> More</a>
+      </nav>
+      <button class="post-btn">Post</button>
+    </div>
+
+    <!-- Profile Content -->
+    <div class="feed profile-feed">
+      <div class="feed-header">
+        <h2>Your Profile</h2>
+      </div>
+
+      <!-- Banner -->
+      <div class="profile-banner">
+        <img src="https://via.placeholder.com/600x200/1d9bf0/ffffff?text=Banner" alt="banner">
+      </div>
+
+      <!-- Profile Info -->
+      <div class="profile-info">
+        <div class="profile-avatar-container">
+          <img src="https://via.placeholder.com/120" alt="profile" class="profile-avatar">
+        </div>
+        
+        <button class="edit-profile-btn" id="editProfileBtn">Edit profile</button>
+
+        <h2>You</h2>
+        <p class="handle">@yourusername</p>
+        <p class="bio">Building my Twitter clone 🔥 | Learning full-stack development</p>
+        
+        <div class="profile-stats">
+          <span><strong>248</strong> Following</span>
+          <span><strong>1.2K</strong> Followers</span>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="profile-tabs">
+        <div class="tab active">Posts</div>
+        <div class="tab">Replies</div>
+        <div class="tab">Highlights</div>
+        <div class="tab">Media</div>
+        <div class="tab">Likes</div>
+      </div>
+
+      <!-- User's Posts -->
+      <div id="profilePostsContainer">
+        <!-- Posts will be loaded here -->
+      </div>
+    </div>
+
+    <!-- Right Sidebar -->
+    <div class="right-sidebar">
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search X">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <!-- Edit Profile Modal -->
+<div id="editModal" class="modal" style="display: none;">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Edit profile</h2>
+      <button id="closeModal" class="close-btn">✕</button>
+    </div>
+    
+    <div class="modal-body">
+      <div class="modal-field">
+        <label>Profile Picture</label>
+        <input type="file" id="modalAvatarUpload" accept="image/*">
+      </div>
+      
+      <div class="modal-field">
+        <label>Name</label>
+        <input type="text" id="modalName" value="You">
+      </div>
+      
+      <div class="modal-field">
+        <label>Username</label>
+        <input type="text" id="modalUsername" value="@yourusername">
+      </div>
+      
+      <div class="modal-field">
+        <label>Bio</label>
+        <textarea id="modalBio" rows="3">Building my Twitter clone 🔥 | Learning full-stack development</textarea>
+      </div>
+    </div>
+    
+    <div class="modal-footer">
+      <button id="cancelEdit" class="cancel-btn">Cancel</button>
+      <button id="saveProfile" class="save-btn">Save</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

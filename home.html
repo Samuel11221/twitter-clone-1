@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home • X</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+  
+  <div class="main-container">
+    
+    <div class="left-sidebar">
+  <div class="logo">𝕏</div>
+  <nav>
+    <a href="home.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#"><i class="fa-solid fa-magnifying-glass"></i> Explore</a>
+    <a href="#"><i class="fa-solid fa-bell"></i> Notifications</a>
+    <a href="#"><i class="fa-solid fa-envelope"></i> Messages</a>
+    <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+    <a href="#"><i class="fa-solid fa-ellipsis"></i> More</a>
+  </nav>
+  ...
+</div>
+
+    <!-- Main Feed -->
+    <div class="feed">
+      <div id="postsContainer">
+  <!-- Posts will appear here -->
+</div>
+
+    <!-- Post Composer -->
+<div class="composer">
+  <img src="https://via.placeholder.com/48" alt="You" class="avatar">
+  <div class="composer-input" style="width: 100%;">
+    <textarea id="postInput" placeholder="What is happening?!"></textarea>
+    
+    <!-- Image Preview -->
+    <div id="imagePreview" class="image-preview" style="display: none;">
+      <img id="previewImg" src="" alt="preview">
+      <button id="removeImage" class="remove-image-btn">×</button>
+    </div>
+
+    <div class="composer-actions">
+      <label for="imageUpload" class="upload-label">
+        <i class="fa-regular fa-image"></i>
+      </label>
+      <input type="file" id="imageUpload" accept="image/*" hidden>
+      <button class="tweet-btn" id="tweetBtn">Post</button>
+    </div>
+  </div>
+</div>
+      <div id="postsContainer">
+        <!-- Posts will appear here -->
+      </div>
+    </div>
+
+    <!-- Right Sidebar -->
+    <div class="right-sidebar">
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search X">
+      </div>
+
+      <div class="trending-box">
+        <h3>Trending in Nigeria</h3>
+        <div class="trend-item">#EndBadGovernance</div>
+        <div class="trend-item">#Afrobeats</div>
+        <div class="trend-item">#Crypto</div>
+        <div class="trend-item">#Lagos</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
